@@ -4,8 +4,9 @@ import NarBar from "@/components/navbar/NarBar.vue";
 </script>
 
 <template>
-  <NarBar>页面内容666</NarBar>
-
+  <NarBar>
+      <router-view />
+  </NarBar>
 </template>
 
 <style scoped>

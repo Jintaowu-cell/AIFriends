@@ -4,6 +4,8 @@ import CreateIndex from "@/views/create/CreateIndex.vue";
 import LoginIndex from "@/views/user/account/LoginIndex.vue";
 import RegisterIndex from "@/views/user/account/RegisterIndex.vue";
 import SpaceIndex from "@/views/user/space/SpaceIndex.vue";
+import FriendIndex from "@/views/friend/FriendIndex.vue";
+import NotFoundIndex from "@/views/error/NotFoundIndex.vue";
 
 
 const router = createRouter({
@@ -16,27 +18,27 @@ const router = createRouter({
     },
     {
       path: '/friend/',
-      component: 'FriendIndex',
+      component: FriendIndex,
       name:  'friend-index'
     },
     {
       path: '/create',
-      component: 'CreateIndex',
+      component: CreateIndex,
       name: 'create-index'
     },
     {
       path: '/404/',
-      component: 'NotFoundIndex',
+      component: NotFoundIndex,
       name: '404'
     },
     {
       path: '/user/account/',
-      component: 'LoginIndex',
+      component: LoginIndex,
       name: 'user-account-login-index'
     },
     {
       path: '/user/register/',
-      component: 'RegisterIndex',
+      component: RegisterIndex,
       name: 'user-account-register-index'
     },
     {
@@ -44,11 +46,14 @@ const router = createRouter({
       component: SpaceIndex,
       name: 'user-space-index'
     },
+
     {
-      path: '/user/space/:user_id',
-      component: SpaceIndex,
-      name: 'user-space-index'
-    },
+      path: '/:pathMatch(.*)*',
+      component: NotFoundIndex,
+      name: 'not-found'
+
+    }
+
   ],
 })
 

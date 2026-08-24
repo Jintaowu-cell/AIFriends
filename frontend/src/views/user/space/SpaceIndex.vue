@@ -1,9 +1,15 @@
 <script setup>
 
+import {useRoute, useRouter} from "vue-router";
+
+
+const route = useRoute()
+const router = useRouter()
+
 </script>
 
 <template>
-我的空间
+我的空间:{{route.params.user_id }}
 </template>
 
 <style scoped>
