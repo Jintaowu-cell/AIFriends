@@ -31,7 +31,7 @@ import SearchIcon from "@/components/navbar/icon/SearchIcon.vue";
         </div>
         
         <div class="navbar-end">
-          <butten class="btn btn-ghost text-lg">登录</butten>
+          <router-link :to="{name:'user-account-login-index'}"  active-class="btn-active"  class="btn btn-ghost text-lg">登录</router-link>
         </div>
 
 
@@ -47,21 +47,21 @@ import SearchIcon from "@/components/navbar/icon/SearchIcon.vue";
         <ul class="menu w-full grow">
 
           <li>
-          <router-link :to="{name:'homepage-index'}" class="is-drawer-close:tooltip is-drawer-close:tooltip-right py-3" data-tip="首页">
+          <router-link :to="{name:'homepage-index'}" active-class="menu-focus" class="is-drawer-close:tooltip is-drawer-close:tooltip-right py-3" data-tip="首页">
               <HomePageIcon/>
               <span class="is-drawer-close:hidden text-base ml-2 whitespace-nowrap">首页</span>
             </router-link>
           </li>
 
           <li>
-            <router-link :to="{name:'friend-index'}" class="is-drawer-close:tooltip is-drawer-close:tooltip-right py-3" data-tip="好友">
+            <router-link :to="{name:'friend-index'}" active-class="menu-focus" class="is-drawer-close:tooltip is-drawer-close:tooltip-right py-3" data-tip="好友">
               <FriendIcon/>
               <span class="is-drawer-close:hidden text-base ml-2 whitespace-nowrap">好友</span>
             </router-link>
           </li>
 
           <li>
-            <router-link :to="{name:'create-index'}"  class="is-drawer-close:tooltip is-drawer-close:tooltip-right py-3" data-tip="创作">
+            <router-link :to="{name:'create-index'}" active-class="menu-focus" class="is-drawer-close:tooltip is-drawer-close:tooltip-right py-3" data-tip="创作">
               <CreateIcon/>
               <span class="is-drawer-close:hidden text-base ml-2 whitespace-nowrap">创作</span>
             </router-link>
